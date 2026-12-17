@@ -104,6 +104,16 @@ This repository is MIT-licensed software. It does not implement paid plans, acco
 
 Estimate potential savings as `(current CI minutes − balanced CI minutes) × runs per month × cost per CI minute`. Compare your slowest shard before and after splitting, using your own runner pricing and workload; results depend on setup and are not guaranteed.
 
+## Host the landing page
+
+The static landing page is in `site/`; it has no build step. The GitHub Action itself runs in GitHub Actions, but the landing page can be hosted on GitHub Pages, Netlify, or Vercel.
+
+- **GitHub Pages:** Merge to `main`, then in repository **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. The `Deploy landing page` workflow publishes `site/` on pushes to `main`; you can also run it manually from **Actions**.
+- **Netlify:** Import this repository and deploy from `main`. `netlify.toml` sets `site/` as the publish directory.
+- **Vercel:** Import this repository and deploy from `main`. `vercel.json` sets `site/` as the static output directory.
+
+Each host requires its own project/account setup. A public site is available only after the relevant project is configured and, for GitHub Pages, the workflow has run successfully.
+
 ## Support development
 
 If GitHub Sponsors is enabled for my account, you can support ongoing maintenance, CI compatibility updates, and documentation at [github.com/sponsors/arifsakib01](https://github.com/sponsors/arifsakib01). Sponsorship is voluntary and does not change the MIT license or guarantee specific features or response times.

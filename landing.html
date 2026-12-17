@@ -19,7 +19,7 @@
       <a class="text-xl font-bold" href="#top">⚡ Smart Test Splitter</a
       ><a
         class="rounded-lg bg-blue-500 px-4 py-2 font-semibold"
-        href="https://github.com/OWNER/REPOSITORY"
+        href="https://github.com/arifsakib01/smart-test-splitter"
         >View on GitHub</a
       >
     </header>
@@ -32,12 +32,17 @@
             Balance test files by runtime, learn from timing history, and get your feedback loop
             back.
           </p>
-          <a class="mt-8 inline-block rounded-lg bg-blue-500 px-6 py-3 font-bold" href="#demo"
-            >Try the live demo</a
+          <a class="mt-8 inline-block rounded-lg bg-blue-500 px-6 py-3 font-bold" href="#services"
+            >Explore implementation help</a
           >
         </div>
         <div class="rounded-2xl border border-slate-700 bg-slate-900 p-6">
-          <pre class="overflow-auto text-sm text-blue-100"><code>uses: OWNER/smart-test-splitter@v1
+          <p class="mb-3 text-xs uppercase tracking-wide text-slate-400">
+            Example shard durations · illustrative, not measured results
+          </p>
+          <pre
+            class="overflow-auto text-sm text-blue-100"
+          ><code>uses: arifsakib01/smart-test-splitter@v1
 with:
   runner-count: 4
   test-framework: auto</code></pre>
@@ -75,14 +80,15 @@ with:
         </div>
       </section>
       <section id="demo" class="py-16">
-        <h2 class="text-3xl font-bold">ROI calculator & shard visualizer</h2>
+        <h2 class="text-3xl font-bold">Illustrative shard visualizer</h2>
         <p class="mt-2 text-slate-300">
-          A local illustration; values are estimates, not a guarantee.
+          Randomized placeholder jobs only—not measured timings, an ROI calculation, or a savings
+          forecast.
         </p>
         <div class="mt-6 grid gap-8 rounded-2xl bg-slate-900 p-6 md:grid-cols-2">
-          <form id="roi" class="space-y-4">
+          <div id="visualizer-controls" class="space-y-4">
             <label class="block"
-              >Current CI minutes per run<input
+              >Illustrative total test duration (minutes)<input
                 id="minutes"
                 class="mt-1 w-full rounded bg-slate-800 p-3"
                 type="number"
@@ -95,23 +101,15 @@ with:
                 type="number"
                 min="1"
                 max="12"
-                value="4" /></label
-            ><label class="block"
-              >Runs per month<input
-                id="runs"
-                class="mt-1 w-full rounded bg-slate-800 p-3"
-                type="number"
-                min="1"
-                value="500"
+                value="4"
             /></label>
-            <p id="savings" class="text-xl font-bold text-emerald-300" aria-live="polite"></p>
-          </form>
+          </div>
           <div>
             <canvas
               id="chart"
               class="h-56 w-full border-b border-slate-600"
               height="220"
-              aria-label="Estimated LPT test shard load by runner"
+              aria-label="Randomized illustrative shard load by runner"
             ></canvas>
             <p class="mt-3 text-sm text-slate-400">
               Illustrative LPT load distribution (randomized demo values).
@@ -119,65 +117,71 @@ with:
           </div>
         </div>
       </section>
-      <section class="py-16">
-        <h2 class="text-3xl font-bold">Straightforward, illustrative plans</h2>
-        <p class="mt-2 text-sm text-slate-400">
-          Pricing below is a concept only; the software has no paid tiers or hosted service.
+      <section id="services" class="py-16">
+        <p class="font-semibold text-blue-300">HANDS-ON IMPLEMENTATION · PAID SERVICE</p>
+        <h2 class="mt-2 text-3xl font-bold">CI test-splitting setup and optimization</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">
+          For teams running GitHub Actions whose test shards finish at very different times, a
+          scoped engagement can help put the open-source action into practice. This is a
+          professional service, not a subscription or hosted analytics product.
         </p>
-        <div class="mt-7 grid gap-5 md:grid-cols-3">
-          <article class="rounded-xl border border-slate-700 p-6">
-            <h3 class="text-xl font-bold">Free</h3>
-            <p class="my-4 text-3xl">$0</p>
-            <p>Open-source action, local history, unlimited local planning.</p>
+        <div class="mt-7 grid gap-5 md:grid-cols-2">
+          <article class="rounded-xl bg-slate-900 p-6">
+            <h3 class="font-bold">What the work can cover</h3>
+            <ul class="mt-3 list-disc space-y-2 pl-5 text-slate-300">
+              <li>Assess the existing CI workflow, test commands, and shard imbalance.</li>
+              <li>Set up the splitter matrix and wire shard execution into GitHub Actions.</li>
+              <li>Configure timing-history artifacts and reporter measurements where supported.</li>
+              <li>Review representative runs and document configuration adjustments.</li>
+            </ul>
           </article>
-          <article class="rounded-xl border border-blue-500 p-6">
-            <h3 class="text-xl font-bold">Pro concept</h3>
-            <p class="my-4 text-3xl">$19 <small class="text-sm">/ mo</small></p>
-            <p>Concept for managed history and team insights.</p>
-          </article>
           <article class="rounded-xl border border-slate-700 p-6">
-            <h3 class="text-xl font-bold">Team concept</h3>
-            <p class="my-4 text-3xl">$49 <small class="text-sm">/ mo</small></p>
-            <p>Concept for shared dashboards and policy controls.</p>
+            <h3 class="font-bold">Scope and limits</h3>
+            <p class="mt-3 text-slate-300">
+              Best suited to teams with an existing GitHub Actions test workflow and a clear need
+              for implementation help. Scope and fees are agreed before work begins; no fixed price
+              or savings guarantee is published.
+            </p>
+            <p class="mt-3 text-slate-300">
+              The MIT-licensed action remains available for self-service at no charge. It does not
+              provide hosted dashboards or managed history. Never send credentials, tokens, or
+              unredacted secrets by email.
+            </p>
+            <a
+              class="mt-5 inline-block rounded-lg bg-blue-500 px-5 py-3 font-semibold"
+              href="mailto:arifsakib62@gmail.com?subject=CI%20test-splitting%20setup"
+              >Discuss an engagement</a
+            >
           </article>
         </div>
       </section>
       <section class="py-14">
-        <h2 class="text-3xl font-bold">Designed for teams that value fast feedback</h2>
-        <div class="mt-6 grid gap-5 md:grid-cols-2">
-          <blockquote class="rounded-xl bg-slate-900 p-6">
-            “See the slowest shard at a glance and spend less time guessing how to split suites.”
-            <footer class="mt-3 text-sm text-slate-400">
-              Illustrative product value statement — not a customer testimonial.
-            </footer>
-          </blockquote>
-          <blockquote class="rounded-xl bg-slate-900 p-6">
-            “Start with a local plan, then add timing history as your workflow matures.”
-            <footer class="mt-3 text-sm text-slate-400">
-              Illustrative product value statement — not a customer testimonial.
-            </footer>
-          </blockquote>
-        </div>
+        <h2 class="text-3xl font-bold">What to expect</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">
+          Shard balance depends on the accuracy of timing data, runner differences, and workflow
+          setup. The splitter plans test shards; your workflow remains responsible for running them.
+          Evaluate changes against your own CI runs—results are not guaranteed.
+        </p>
       </section>
       <section class="mb-20 rounded-2xl bg-blue-600 p-10 text-center">
         <h2 class="text-3xl font-black">Ship the next test run with a better plan.</h2>
         <a
           class="mt-6 inline-block rounded-lg bg-white px-6 py-3 font-bold text-blue-800"
-          href="https://github.com/OWNER/REPOSITORY"
-          >Get started on GitHub</a
+          href="mailto:arifsakib62@gmail.com?subject=CI%20test-splitting%20setup"
+          >Discuss a CI setup</a
         >
       </section>
     </main>
     <footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-400">
-      Smart Test Splitter · MIT License · Replace OWNER/REPOSITORY before launch.
+      Smart Test Splitter · MIT License ·
+      <a href="https://github.com/arifsakib01/smart-test-splitter">Source on GitHub</a>
     </footer>
     <script>
-      const form = document.querySelector('#roi'),
+      const controls = document.querySelector('#visualizer-controls'),
         chart = document.querySelector('#chart');
       function draw() {
         const minutes = Math.max(1, Number(document.querySelector('#minutes').value) || 1);
         const n = Math.max(1, Math.min(12, Number(document.querySelector('#runners').value) || 1));
-        const runs = Math.max(1, Number(document.querySelector('#runs').value) || 1);
         const loads = Array.from({ length: n }, () => 0);
         const jobs = Array.from(
           { length: 24 },
@@ -209,11 +213,8 @@ with:
           context.fillText(value.toFixed(1) + 'm', x + barWidth / 2, height - 40 - barHeight);
           context.fillText('R' + (index + 1), x + barWidth / 2, height - 12);
         });
-        const saved = Math.max(0, minutes - Math.max(...loads)) * runs;
-        document.querySelector('#savings').textContent =
-          'Estimated ' + saved.toFixed(0) + ' CI minutes saved / month';
       }
-      form.addEventListener('input', draw);
+      controls.addEventListener('input', draw);
       window.addEventListener('resize', draw);
       draw();
     </script>

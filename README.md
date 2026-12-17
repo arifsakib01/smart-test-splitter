@@ -90,25 +90,34 @@ The splitter sorts ordinary files from longest estimated duration to shortest an
 
 LPT's standard greedy approximation applies to ordinary files on identical parallel runners. When flaky files are selected, they are placed on a separate additional runner, estimated at 3× duration; that isolated runner is outside the ordinary LPT bound. Artifacts are searched in recent completed runs for the current branch; cross-repository or fork transfer depends on artifact access and token permissions.
 
-## Illustrative pricing (not a billing offer)
+## Paid CI setup and optimization
 
-| Tier | Indicative price | Intended use                                               |
-| ---- | ---------------- | ---------------------------------------------------------- |
-| Free | $0               | Community use and local timing file                        |
-| Pro  | $19/month        | Illustrative managed-history and team insights concept     |
-| Team | $49/month        | Illustrative shared dashboards and policy controls concept |
+The MIT-licensed action and local CLI remain available for self-service use at no charge. For
+teams that want hands-on implementation help, a scoped paid engagement can cover:
 
-This repository is MIT-licensed software. It does not implement paid plans, accounts, hosted dashboards, or an ROI service; figures above are planning examples only.
+- Reviewing the current GitHub Actions workflow, test commands, and shard balance.
+- Setting up the splitter matrix and connecting it to the team's test execution jobs.
+- Configuring timing-history artifacts and reporter measurements where supported.
+- Reviewing representative runs and documenting configuration adjustments.
 
-## ROI calculator
+This is professional services, not a paid software tier. The project does not provide hosted
+dashboards or managed timing history. Scope and fees are agreed before work begins; no fixed price
+or savings guarantee is published. Never send credentials, tokens, or unredacted secrets by email.
+To discuss a scoped engagement, contact [arifsakib62@gmail.com](mailto:arifsakib62@gmail.com).
 
-Estimate potential savings as `(current CI minutes − balanced CI minutes) × runs per month × cost per CI minute`. Compare your slowest shard before and after splitting, using your own runner pricing and workload; results depend on setup and are not guaranteed.
+## Assessing CI impact
+
+The visualizer on the landing page uses randomized illustrative test durations. It is not based on
+your workflow, does not calculate ROI, and is not a savings forecast. To evaluate the action,
+compare actual slowest-shard durations from representative runs before and after setup, accounting
+for runner pricing and workload. Results depend on timing data and workflow configuration.
 
 ## Support development
 
 If GitHub Sponsors is enabled for my account, you can support ongoing maintenance, CI compatibility updates, and documentation at [github.com/sponsors/arifsakib01](https://github.com/sponsors/arifsakib01). Sponsorship is voluntary and does not change the MIT license or guarantee specific features or response times.
 
 ## Contributing
+
 1. Fork the repository and create a feature branch.
 2. Install Node.js 20 and run `npm ci`.
 3. Run `npm test`, `npm run lint`, and `npm run build`.
